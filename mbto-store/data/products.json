@@ -1,0 +1,172 @@
+[
+  {
+    "id": "bold-red",
+    "title": "Bold Red Milk Bottle Tops",
+    "collection": "bold",
+    "slug": "bold-red",
+    "description": "Reusable caps for glass milk bottles. Stops spills, looks great.",
+    "images": ["/images/bold-red-1.svg"],
+    "variants": [
+      { "id": "bold-red-3", "label": "3 pack", "priceGBP": 3.99, "stock": 100, "packSize": 3, "gtin": null, "mpn": "MBTO-BR-3" },
+      { "id": "bold-red-6", "label": "6 pack", "priceGBP": 6.99, "stock": 100, "packSize": 6, "gtin": null, "mpn": "MBTO-BR-6" }
+    ],
+    "attributes": { "material": "food-grade LDPE", "madeIn": "UK", "since": 1993 },
+    "identifierExists": false
+  },
+  {
+    "id": "bold-blue",
+    "title": "Bold Blue Milk Bottle Tops",
+    "collection": "bold",
+    "slug": "bold-blue",
+    "description": "Reusable caps for glass milk bottles. Stops spills, looks great.",
+    "images": ["/images/bold-blue-1.jpg"],
+    "variants": [
+      { "id": "bold-blue-3", "label": "3 pack", "priceGBP": 3.99, "stock": 100, "packSize": 3, "gtin": null, "mpn": "MBTO-BB-3" },
+      { "id": "bold-blue-6", "label": "6 pack", "priceGBP": 6.99, "stock": 100, "packSize": 6, "gtin": null, "mpn": "MBTO-BB-6" }
+    ],
+    "attributes": { "material": "food-grade LDPE", "madeIn": "UK", "since": 1993 },
+    "identifierExists": false
+  },
+  {
+    "id": "bold-green",
+    "title": "Bold Green Milk Bottle Tops",
+    "collection": "bold",
+    "slug": "bold-green",
+    "description": "Reusable caps for glass milk bottles. Stops spills, looks great.",
+    "images": ["/images/bold-green-1.svg"],
+    "variants": [
+      { "id": "bold-green-3", "label": "3 pack", "priceGBP": 3.99, "stock": 100, "packSize": 3, "gtin": null, "mpn": "MBTO-BG-3" },
+      { "id": "bold-green-6", "label": "6 pack", "priceGBP": 6.99, "stock": 100, "packSize": 6, "gtin": null, "mpn": "MBTO-BG-6" }
+    ],
+    "attributes": { "material": "food-grade LDPE", "madeIn": "UK", "since": 1993 },
+    "identifierExists": false
+  },
+  {
+    "id": "bold-black",
+    "title": "Bold Black Milk Bottle Tops",
+    "collection": "bold",
+    "slug": "bold-black",
+    "description": "Reusable caps for glass milk bottles. Stops spills, looks great.",
+    "images": ["/images/bold-black-1.jpg"],
+    "variants": [
+      { "id": "bold-black-3", "label": "3 pack", "priceGBP": 3.99, "stock": 100, "packSize": 3, "gtin": null, "mpn": "MBTO-BK-3" },
+      { "id": "bold-black-6", "label": "6 pack", "priceGBP": 6.99, "stock": 100, "packSize": 6, "gtin": null, "mpn": "MBTO-BK-6" }
+    ],
+    "attributes": { "material": "food-grade LDPE", "madeIn": "UK", "since": 1993 },
+    "identifierExists": false
+  },
+  {
+    "id": "bold-yellow",
+    "title": "Bold Yellow Milk Bottle Tops",
+    "collection": "bold",
+    "slug": "bold-yellow",
+    "description": "Reusable caps for glass milk bottles. Stops spills, looks great.",
+    "images": ["/images/bold-yellow-1.svg"],
+    "variants": [
+      { "id": "bold-yellow-3", "label": "3 pack", "priceGBP": 3.99, "stock": 100, "packSize": 3, "gtin": null, "mpn": "MBTO-BY-3" },
+      { "id": "bold-yellow-6", "label": "6 pack", "priceGBP": 6.99, "stock": 100, "packSize": 6, "gtin": null, "mpn": "MBTO-BY-6" }
+    ],
+    "attributes": { "material": "food-grade LDPE", "madeIn": "UK", "since": 1993 },
+    "identifierExists": false
+  },
+  {
+    "id": "pastel-pink",
+    "title": "Pastel Pink Milk Bottle Tops",
+    "collection": "pastel",
+    "slug": "pastel-pink",
+    "description": "Reusable caps for glass milk bottles. Stops spills, looks great.",
+    "images": ["/images/pastel-pink-1.svg"],
+    "variants": [
+      { "id": "pastel-pink-3", "label": "3 pack", "priceGBP": 3.99, "stock": 100, "packSize": 3, "gtin": null, "mpn": "MBTO-PP-3" },
+      { "id": "pastel-pink-6", "label": "6 pack", "priceGBP": 6.99, "stock": 100, "packSize": 6, "gtin": null, "mpn": "MBTO-PP-6" }
+    ],
+    "attributes": { "material": "food-grade LDPE", "madeIn": "UK", "since": 1993 },
+    "identifierExists": false
+  },
+  {
+    "id": "pastel-baby-blue",
+    "title": "Pastel Baby Blue Milk Bottle Tops",
+    "collection": "pastel",
+    "slug": "pastel-baby-blue",
+    "description": "Reusable caps for glass milk bottles. Stops spills, looks great.",
+    "images": ["/images/pastel-baby-blue-1.svg"],
+    "variants": [
+      { "id": "pastel-baby-blue-3", "label": "3 pack", "priceGBP": 3.99, "stock": 100, "packSize": 3, "gtin": null, "mpn": "MBTO-PBB-3" },
+      { "id": "pastel-baby-blue-6", "label": "6 pack", "priceGBP": 6.99, "stock": 100, "packSize": 6, "gtin": null, "mpn": "MBTO-PBB-6" }
+    ],
+    "attributes": { "material": "food-grade LDPE", "madeIn": "UK", "since": 1993 },
+    "identifierExists": false
+  },
+  {
+    "id": "pastel-mint",
+    "title": "Pastel Mint Milk Bottle Tops",
+    "collection": "pastel",
+    "slug": "pastel-mint",
+    "description": "Reusable caps for glass milk bottles. Stops spills, looks great.",
+    "images": ["/images/pastel-mint-1.jpg"],
+    "variants": [
+      { "id": "pastel-mint-3", "label": "3 pack", "priceGBP": 3.99, "stock": 100, "packSize": 3, "gtin": null, "mpn": "MBTO-PM-3" },
+      { "id": "pastel-mint-6", "label": "6 pack", "priceGBP": 6.99, "stock": 100, "packSize": 6, "gtin": null, "mpn": "MBTO-PM-6" }
+    ],
+    "attributes": { "material": "food-grade LDPE", "madeIn": "UK", "since": 1993 },
+    "identifierExists": false
+  },
+  {
+    "id": "pastel-lavender",
+    "title": "Pastel Lavender Milk Bottle Tops",
+    "collection": "pastel",
+    "slug": "pastel-lavender",
+    "description": "Reusable caps for glass milk bottles. Stops spills, looks great.",
+    "images": ["/images/pastel-lavender-1.jpg"],
+    "variants": [
+      { "id": "pastel-lavender-3", "label": "3 pack", "priceGBP": 3.99, "stock": 100, "packSize": 3, "gtin": null, "mpn": "MBTO-PL-3" },
+      { "id": "pastel-lavender-6", "label": "6 pack", "priceGBP": 6.99, "stock": 100, "packSize": 6, "gtin": null, "mpn": "MBTO-PL-6" }
+    ],
+    "attributes": { "material": "food-grade LDPE", "madeIn": "UK", "since": 1993 },
+    "identifierExists": false
+  },
+  {
+    "id": "pastel-cream",
+    "title": "Pastel Cream Milk Bottle Tops",
+    "collection": "pastel",
+    "slug": "pastel-cream",
+    "description": "Reusable caps for glass milk bottles. Stops spills, looks great.",
+    "images": ["/images/pastel-cream-1.svg"],
+    "variants": [
+      { "id": "pastel-cream-3", "label": "3 pack", "priceGBP": 3.99, "stock": 100, "packSize": 3, "gtin": null, "mpn": "MBTO-PC-3" },
+      { "id": "pastel-cream-6", "label": "6 pack", "priceGBP": 6.99, "stock": 100, "packSize": 6, "gtin": null, "mpn": "MBTO-PC-6" }
+    ],
+    "attributes": { "material": "food-grade LDPE", "madeIn": "UK", "since": 1993 },
+    "identifierExists": false
+  },
+  {
+    "id": "bold-mixed",
+    "title": "Bold Mixed Pack Milk Bottle Tops",
+    "collection": "bold",
+    "slug": "bold-mixed",
+    "description": "Assorted bold colour mix for glass milk bottles. Perfect variety pack.",
+    "images": ["/images/bold-mixed-1.jpg"],
+    "variants": [
+      { "id": "bold-mixed-3", "label": "3 pack", "priceGBP": 3.99, "stock": 100, "packSize": 3, "gtin": null, "mpn": "MBTO-BM-3" },
+      { "id": "bold-mixed-6", "label": "6 pack", "priceGBP": 6.99, "stock": 100, "packSize": 6, "gtin": null, "mpn": "MBTO-BM-6" },
+      { "id": "bold-mixed-12", "label": "12 pack", "priceGBP": 12.99, "stock": 100, "packSize": 12, "gtin": null, "mpn": "MBTO-BM-12" }
+    ],
+    "attributes": { "material": "food-grade LDPE", "madeIn": "UK", "since": 1993 },
+    "identifierExists": false
+  },
+  {
+    "id": "pastel-mixed",
+    "title": "Pastel Mixed Pack Milk Bottle Tops",
+    "collection": "pastel",
+    "slug": "pastel-mixed",
+    "description": "Assorted pastel colour mix for UK glass milk bottles. Perfect variety pack.",
+    "images": ["/images/pastel-mixed-1.svg"],
+    "variants": [
+      { "id": "pastel-mixed-3", "label": "3 pack", "priceGBP": 3.99, "stock": 100, "packSize": 3, "gtin": null, "mpn": "MBTO-PM-3" },
+      { "id": "pastel-mixed-6", "label": "6 pack", "priceGBP": 6.99, "stock": 100, "packSize": 6, "gtin": null, "mpn": "MBTO-PM-6" },
+      { "id": "pastel-mixed-12", "label": "12 pack", "priceGBP": 12.99, "stock": 100, "packSize": 12, "gtin": null, "mpn": "MBTO-PM-12" }
+    ],
+    "attributes": { "material": "food-grade LDPE", "madeIn": "UK", "since": 1993 },
+    "identifierExists": false
+  }
+]
